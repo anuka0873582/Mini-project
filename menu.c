@@ -28,5 +28,7 @@ int main()
     default:
     printf("0sorry ,try next time\n");
 
+    return 0;
+
   }
 }
